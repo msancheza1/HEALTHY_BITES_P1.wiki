@@ -1,6 +1,6 @@
 **Weekly Meeting 3**
 
-**Topic:** Deliverable Organization & Start of SRS
+**Topic:** Deliverable Organization & Start Deliverable 1
 
 **Summary:**
 The team organized responsibilities for Deliverable 1 and started developing the document, including Introduction and Functional Requirements.
