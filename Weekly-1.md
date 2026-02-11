@@ -1,7 +1,10 @@
 Weekly Meeting 1
+
+
 Topic: Project Idea & Product Vision Definition
 
 Summary:
+
 The team discussed possible project ideas and selected the concept of a personalized nutrition and recipe recommendation platform. We worked on defining the Product Vision and identifying the main problem we want to solve.
 
 
