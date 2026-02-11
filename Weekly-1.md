@@ -9,7 +9,7 @@ The team discussed possible project ideas and selected the concept of a personal
 
 
 
-Jose Luis Restrepo
+**Jose Luis Restrepo**
 Last week: Participated in brainstorming sessions and contributed ideas about health-based recipe personalization.
 This week: Support the development of the Product Vision Board.
 Obstacles: None.
