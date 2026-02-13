@@ -25,8 +25,6 @@
    xiii. [Weekly 13: 2026-04-30](Weekly-13)  
    xiv. [Weekly 14: 2026-05-07](Weekly-14)  
    xv. [Weekly 15: 2026-05-14](Weekly-15)
-   xv. [Weekly 15: 2026-05-21](Weekly-16)
-   xv. [Weekly 15: 2026-05-28](Weekly-17)
 
 
 2. Retrospective  
