@@ -528,7 +528,9 @@ Includes:
 <img width="1280" height="688" alt="image" src="https://github.com/user-attachments/assets/c37f4bbb-d051-4325-b709-929a33bf3c36" />
 
 
+# VIDEO
 
+[Deliverable 1 video](https://youtu.be/UKPsUGaWPk8)
 
 
 ---
