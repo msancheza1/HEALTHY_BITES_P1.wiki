@@ -521,6 +521,18 @@ Includes:
 
 ---
 
+
+# DIAGRAMS 
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/aba40ae2-9587-4a33-8692-3e09d938cd10" />
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/aba40ae2-9587-4a33-8692-3e09d938cd10" />
+
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/5f736ea3-8a8d-40a7-ac78-f577b782e682" />
+
+
+
+
+
+---
 # 📌 Standard Reference
 
 This document follows the structure recommended by:
