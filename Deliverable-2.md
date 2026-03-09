@@ -31,7 +31,8 @@
 
 ## 1.3. Data Model
 
-## 1.4. 
+## 1.4. Deployment Diagram
+
 
 
 ---
