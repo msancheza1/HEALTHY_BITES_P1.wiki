@@ -32,6 +32,7 @@
 ## 1.3. Data Model
 
 ## 1.4. Deployment Diagram
+<img width="1424" height="811" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/9b5c1a81-b9c9-4b59-9ab7-f72c42889b5c" />
 
 
 
