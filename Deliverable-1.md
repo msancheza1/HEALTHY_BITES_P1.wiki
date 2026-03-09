@@ -492,16 +492,6 @@ All requirements include priority labels.
 
 🔗 https://youtu.be/UKPsUGaWPk8 
 
-**Requirements:**
-- 5–7 minutes
-- All members appear
-- Includes:
-  - Project name
-  - Problem/opportunity
-  - Team members
-  - Value proposition
-  - Top 12 functional requirements
-
 ---
 
 # 4. Project Management
