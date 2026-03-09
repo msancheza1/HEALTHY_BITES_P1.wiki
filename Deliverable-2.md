@@ -36,7 +36,7 @@
 
 ---
 
-2. Mockups
+# 2. Mockups
 
 
 ---
