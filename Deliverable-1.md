@@ -42,23 +42,6 @@ The proposed system is a **web-based nutrition and recipe recommendation platfor
 
 The product operates as an independent system, accessible through a web browser, and may later be integrated with external services such as food databases or third-party authentication providers. The system does not depend on any existing legacy system.
 
-### Interfaces and Constraints
-
-**System interfaces:** Backend services for user management, recipes, and recommendations.  
-
-**User interfaces:** GUI accessible from desktop and mobile browsers.  
-
-**Hardware interfaces:** No specific hardware required.  
-
-**Software interfaces:** Optional integration with external nutrition APIs.  
-
-**Communication interfaces:** Secure communication using HTTPS.  
-
-**Memory:** Persistent storage for user data and recipes.  
-
-**Operations:** Continuous operation with on-demand access.  
-
-**Site adaptation:** No site-specific configuration required.
 
 ---
 
