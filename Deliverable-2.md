@@ -47,5 +47,12 @@
 
 # 2. Mockups
 
+FR16 — Step-by-step recipe view
 
+<img width="764" height="607" alt="image" src="https://github.com/user-attachments/assets/6938a037-270f-4fd9-b006-e3d01e610280" />
+
+<img width="821" height="324" alt="image" src="https://github.com/user-attachments/assets/afb76957-08c7-4bf0-8be2-93c0dc511edc" />
+
+
+https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&t=TjpUUXUKUbdjNcV6-0&fullscreen=1 
 ---
