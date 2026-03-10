@@ -36,6 +36,9 @@
 
 ## 1.3. Data Model
 
+<img width="2265" height="3007" alt="image" src="https://github.com/user-attachments/assets/57ef44f1-4a81-4a18-93ad-1e60629e0cb9" />
+
+
 ## 1.4.  implementation diagram
 <img width="1424" height="811" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/9b5c1a81-b9c9-4b59-9ab7-f72c42889b5c" />
 
