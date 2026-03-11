@@ -63,9 +63,12 @@ FR16 — Step-by-step recipe view
 
 https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&t=TjpUUXUKUbdjNcV6-0&fullscreen=1 
 
+
 FR17 — Recipe search 
 
+
 FR14 — Recipe Catalog
+
 
 FR19 — Recipe selection
 
