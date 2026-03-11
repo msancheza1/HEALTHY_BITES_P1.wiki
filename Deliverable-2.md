@@ -66,6 +66,8 @@ https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&
 
 FR17 — Recipe search 
 
+<img width="715" height="64" alt="image" src="https://github.com/user-attachments/assets/5b0b244a-533c-422c-ac3c-cf0b31d76b96" />
+
 
 FR14 — Recipe Catalog
 
