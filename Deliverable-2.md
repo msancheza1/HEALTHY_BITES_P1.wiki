@@ -47,18 +47,29 @@
 
 # 2. Mockups
 
-FR15 — Recipe details 
-
-FR16 — Step-by-step recipe view 
-
 FR11 — Physical Status Classification 
 
+<img width="703" height="237" alt="image" src="https://github.com/user-attachments/assets/6379a744-37df-45a8-9686-428a2c2b371c" />
 
+
+FR15 — Recipe details 
 
 <img width="764" height="607" alt="image" src="https://github.com/user-attachments/assets/6938a037-270f-4fd9-b006-e3d01e610280" />
 
+
+FR16 — Step-by-step recipe view 
+
 <img width="544" height="800" alt="image" src="https://github.com/user-attachments/assets/a2c511e6-e666-4a08-b63c-dedb74b8f169" />
 
-
 https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&t=TjpUUXUKUbdjNcV6-0&fullscreen=1 
+
+FR17 — Recipe search 
+FR14 — Recipe Catalog
+FR19 — Recipe selection
+
+<img width="705" height="623" alt="image" src="https://github.com/user-attachments/assets/9050381f-9dee-4690-b3e7-d0f0a22598e9" />
+
+<img width="1274" height="431" alt="image" src="https://github.com/user-attachments/assets/fae84d8f-4399-42a8-809e-d7331285ecc7" />
+
+https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?t=iEYFPu6bqueW2kfs-20&fullscreen=1
 ---
