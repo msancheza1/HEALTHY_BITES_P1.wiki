@@ -76,10 +76,12 @@ FR19 — Recipe selection
 
 <img width="705" height="623" alt="image" src="https://github.com/user-attachments/assets/9050381f-9dee-4690-b3e7-d0f0a22598e9" />
 
+
+FR21 — Progress history 
+
 <img width="1274" height="431" alt="image" src="https://github.com/user-attachments/assets/fae84d8f-4399-42a8-809e-d7331285ecc7" />
 
 
-FR21 — Progress history 
 
 https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?t=iEYFPu6bqueW2kfs-20&fullscreen=1
 
