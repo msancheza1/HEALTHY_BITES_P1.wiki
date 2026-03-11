@@ -81,6 +81,12 @@ https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?t=iE
 
 
 FR13 — Preference-aware recommendations
+
+<img width="246" height="335" alt="image" src="https://github.com/user-attachments/assets/3f72c9d2-0e60-46b4-9054-b1ca86cf3ff4" />
+
+
 FR25 - PLATFORM LOGO 
+<img width="650" height="463" alt="image" src="https://github.com/user-attachments/assets/4a9a619b-d5d5-4a47-95f7-467f95ebf50e" />
+
 
 ---
