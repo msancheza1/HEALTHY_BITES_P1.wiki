@@ -5,6 +5,7 @@
 **Summary:**
 The team began working on the visual identity and project structure, defining initial elements such as the logo and preparing the development environment. The first commits were made and the team started organizing the structure for Sprint 2.
 
+
 **Jose Luis Restrepo**
 
 Last week: Participated in initial project discussions and planning.
