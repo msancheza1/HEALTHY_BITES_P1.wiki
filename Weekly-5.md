@@ -1,43 +1,61 @@
-Weekly Meeting 5
+# Week 2
 
-Topic: Architecture Diagrams & UI Improvements
+## Topic
+**Architecture Diagrams & UI Improvements**
 
-Summary: The team worked on system architecture and interface improvements. Several diagrams were created to describe the system structure, while front-end elements such as the login and profile pages were improved.
+## Summary
+The team worked on architectural documentation by creating diagrams and improving the platform’s interface, including adjustments to login and profile sections.
 
-Jose Luis Restrepo
+---
 
-Last week:Created the first logo prototype for the project.
+## Team Progress
 
-This week:Improved the visual identity of the platform and supported repository updates.
+### Jose Luis Restrepo
 
-Obstacles:None significant.
+| Section | Description |
+|---|---|
+| **Last week** | Created the first prototype of the project logo. |
+| **This week** | Improved the platform’s visual identity and supported repository updates. |
+| **Obstacles** | None significant. |
 
-Yilmar Murillo
+---
 
-Last week: Worked on front-end adjustments.
+### Yilmar Murillo
 
-This week: Created the Deployment Diagram and improved the website logo and user interface. Also updated the front-end to improve the login and profile views.
+| Section | Description |
+|---|---|
+| **Last week** | Worked on early front-end improvements. |
+| **This week** | Created the **Deployment Diagram** and improved the UI including login and user profile. |
+| **Obstacles** | Some UI changes required coordination with backend updates. |
 
-Obstacles: Some UI adjustments required coordination with backend changes.
+---
 
-Marianna Sanchez 
+### Mariana Sanchez
 
-Last week: Prepared BMI information for the system.
+| Section | Description |
+|---|---|
+| **Last week** | Prepared BMI-related information for the system. |
+| **This week** | Created the **Model Diagram**, added BMI details, and implemented **Requirement #40**. |
+| **Obstacles** | None significant. |
 
-This week: Created the Model Diagram, added detailed BMI information, and implemented Requirement #40.
+---
 
-Obstacles: None significant.
+### Jeronimo Rodriguez
 
-Jeronimo Rodriguez
+| Section | Description |
+|---|---|
+| **Last week** | Reviewed system components. |
+| **This week** | Created the **Component Diagram** and added a **recipe search feature in the navbar**. |
+| **Obstacles** | Integration required coordination with other modules. |
 
-Last week: Reviewed system architecture components.
-This week: Created the Component Diagram and implemented a simple recipe search feature in the navbar.
-Obstacles: Integration with other components required coordination.
+---
 
-Fabiola Valencia
+### Fabiola Valencia
 
-Last week: Helped organize the repository and project documentation.
+| Section | Description |
+|---|---|
+| **Last week** | Supported repository organization and documentation preparation. |
+| **This week** | Created the **Implementation Diagram** and improved code structure. |
+| **Obstacles** | Some repository configuration adjustments were required. |
 
-This week: Created the Implementation Diagram and performed improvements in the project code structure.
-
-Obstacles: Some configuration adjustments were needed in the repository.
+---
