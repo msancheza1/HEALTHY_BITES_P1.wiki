@@ -1,45 +1,59 @@
-Weekly Meeting 6
+## Topic
+**Feature Implementation & Presentation Preparation**
 
-Topic: Progress Review & Final Definition of Deliverable Sections
+## Summary
+The team focused on implementing new features, improving the system architecture, and preparing the presentation materials for the deliverable.
 
-Summary: The team reviewed progress on Deliverable 1, finalized the structure of the document, and ensured that all required sections were included.
+---
 
-Jose Luis Restrepo
+## Team Progress
 
-Last week:
+### Jose Luis Restrepo
 
-This week:
+| Section | Description |
+|---|---|
+| **Last week** | Improved the project logo and repository updates. |
+| **This week** | Helped integrate features and participated in recording the presentation video. |
+| **Obstacles** | None significant. |
 
-Obstacles:
+---
 
-Yilmar Murillo
+### Yilmar Murillo
 
-Last week:
+| Section | Description |
+|---|---|
+| **Last week** | Completed deployment diagram and UI improvements. |
+| **This week** | Continued improving the interface and user experience. |
+| **Obstacles** | None significant. |
 
-This week:
+---
 
-Obstacles:
+### Mariana Sanchez
 
-Mariana Sanchez
+| Section | Description |
+|---|---|
+| **Last week** | Created the model diagram and requirement #40. |
+| **This week** | Updated system architecture and worked on the **step-by-step recipe feature**. |
+| **Obstacles** | Some features required coordination with other modules. |
 
-Last week:
+---
 
-This week:
+### Jeronimo Rodriguez
 
-Obstacles:
+| Section | Description |
+|---|---|
+| **Last week** | Implemented component diagram and recipe search feature. |
+| **This week** | Participated in feature integration and recording the project presentation video. |
+| **Obstacles** | None significant. |
 
-Jeronimo Rodriguez
+---
 
-Last week:
+### Fabiola Valencia
 
-This week:
+| Section | Description |
+|---|---|
+| **Last week** | Created the implementation diagram. |
+| **This week** | Improved repository maintenance tasks including **removing DB from .gitignore**, updating **views.py**, and improving code formatting. |
+| **Obstacles** | Minor adjustments required to maintain code consistency. |
 
-Obstacles:
-
-Fabiola Valencia
-
-Last week:
-
-This week:
-
-Obstacles:
+---
