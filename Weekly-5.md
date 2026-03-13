@@ -1,5 +1,3 @@
-# Week 2
-
 ## Topic
 **Architecture Diagrams & UI Improvements**
 
