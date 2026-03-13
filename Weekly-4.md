@@ -1,4 +1,3 @@
-# Week 1
 
 ## Topic
 **Initial Design & Project Structure Setup**
