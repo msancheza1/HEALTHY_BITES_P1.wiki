@@ -77,9 +77,9 @@ FR19 — Recipe selection
 <img width="705" height="623" alt="image" src="https://github.com/user-attachments/assets/9050381f-9dee-4690-b3e7-d0f0a22598e9" />
 
 
-FR21 — Progress history 
+FR21 — Favorite recipes
 
-<img width="1274" height="431" alt="image" src="https://github.com/user-attachments/assets/fae84d8f-4399-42a8-809e-d7331285ecc7" />
+<img width="1412" height="736" alt="image" src="https://github.com/user-attachments/assets/26ac4486-a067-47c2-9bfb-4e5485863cbf" />
 
 
 
