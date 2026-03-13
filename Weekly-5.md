@@ -1,8 +1,8 @@
 Weekly Meeting 5
 
-Topic: Progress Review & Final Definition of Deliverable Sections
+Topic: Architecture Diagrams & UI Improvements
 
-Summary: The team reviewed progress on Deliverable 1, finalized the structure of the document, and ensured that all required sections were included.
+Summary: The team worked on system architecture and interface improvements. Several diagrams were created to describe the system structure, while front-end elements such as the login and profile pages were improved.
 
 Jose Luis Restrepo
 
