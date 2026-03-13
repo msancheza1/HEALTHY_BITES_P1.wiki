@@ -1,45 +1,57 @@
-Weekly Meeting 7
+## Topic
+**Final Adjustments & Deliverable Review**
 
-Topic: Progress Review & Final Definition of Deliverable Sections
+## Summary
+The team met with the professor and applied final corrections to the project, including diagram updates, requirement organization, and implementation of missing features.
 
-Summary: The team reviewed progress on Deliverable 1, finalized the structure of the document, and ensured that all required sections were included.
+---
 
-Jose Luis Restrepo
+## Team Progress
 
-Last week:
+### Jose Luis Restrepo
 
-This week:
+| Section | Description |
+|---|---|
+| **Last week** | Supported feature implementation. |
+| **This week** | Participated in final corrections after professor feedback. |
+| **Obstacles** | None significant. |
 
-Obstacles:
+---
 
-Yilmar Murillo
+### Yilmar Murillo
 
-Last week:
+| Section | Description |
+|---|---|
+| **Last week** | Continued UI improvements. |
+| **This week** | Corrected the **Deployment Diagram** and supported final project adjustments. |
+| **Obstacles** | Diagram adjustments were needed to match the final system structure. |
 
-This week:
+---
 
-Obstacles:
+### Mariana Sanchez
 
-Mariana Sanchez
+| Section | Description |
+|---|---|
+| **Last week** | Worked on architecture and functionality organization. |
+| **This week** | Completed documentation tasks and organized final project information. |
+| **Obstacles** | None significant. |
 
-Last week:
+---
 
-This week:
+### Jeronimo Rodriguez
 
-Obstacles:
+| Section | Description |
+|---|---|
+| **Last week** | Supported feature integration. |
+| **This week** | Corrected the **Component Diagram** and adjusted changes after folder reorganization. |
+| **Obstacles** | Folder restructuring required architecture updates. |
 
-Jeronimo Rodriguez
+---
 
-Last week:
+### Fabiola Valencia
 
-This week:
-
-Obstacles:
-
-Fabiola Valencia
-
-Last week:
-
-This week:
-
-Obstacles:
+| Section | Description |
+|---|---|
+| **Last week** | Improved repository structure and formatting. |
+| **This week** | Organized the **project wiki**, completed the **retrospective**, and finalized the **step-by-step recipe feature**. |
+| **Obstacles** | None significant. |
