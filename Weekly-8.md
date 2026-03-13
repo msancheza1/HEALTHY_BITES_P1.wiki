@@ -1,45 +1,65 @@
-Weekly Meeting 8
+## Topic
+**Documentation Organization & Continuous Project Improvements**
 
-Topic: Progress Review & Final Definition of Deliverable Sections
+## Summary
+During this week the team focused on improving the project documentation, organizing the wiki, and applying feedback received from project managers and advisors. Continuous improvements were made to the system functionalities and documentation while ensuring the project structure remained consistent.
 
-Summary: The team reviewed progress on Deliverable 1, finalized the structure of the document, and ensured that all required sections were included.
+---
 
-Jose Luis Restrepo
+## Team Progress
 
-Last week:
+### Jose Luis Restrepo
 
-This week:
+| Section | Description |
+|---|---|
+| **Last week** | Participated in final corrections and improvements after professor feedback. |
+| **This week** | Continued supporting project improvements and repository updates. |
+| **Obstacles** | No major obstacles were encountered during this week. |
 
-Obstacles:
+---
 
-Yilmar Murillo
+### Yilmar Murillo
 
-Last week:
+| Section | Description |
+|---|---|
+| **Last week** | Corrected the Deployment Diagram and supported system adjustments. |
+| **This week** | Reviewed UI improvements and supported minor interface adjustments to maintain consistency. |
+| **Obstacles** | Some front-end adjustments required coordination with other modules. |
 
-This week:
+---
 
-Obstacles:
+### Mariana Sanchez
 
-Mariana Sanchez
+| Section | Description |
+|---|---|
+| **Last week** | Worked on documentation tasks and organization of project information. |
+| **This week** | Completed additional documentation updates and helped refine project descriptions and requirements. |
+| **Obstacles** | No significant obstacles were encountered. |
 
-Last week:
+---
 
-This week:
+### Jeronimo Rodriguez
 
-Obstacles:
+| Section | Description |
+|---|---|
+| **Last week** | Corrected the Component Diagram after the project restructuring. |
+| **This week** | Reviewed system structure and ensured the component relationships remained consistent with the latest changes. |
+| **Obstacles** | Some adjustments were needed due to previous folder restructuring. |
 
-Jeronimo Rodriguez
+---
 
-Last week:
+### Fabiola Valencia
 
-This week:
+| Section | Description |
+|---|---|
+| **Last week** | Organized the project wiki and completed the retrospective documentation. |
+| **This week** | Continued organizing the wiki and maintaining documentation to reflect the most recent project updates. |
+| **Obstacles** | No major obstacles were encountered. |
 
-Obstacles:
+---
 
-Fabiola Valencia
+## Additional Notes
 
-Last week:
-
-This week:
-
-Obstacles:
+- Weekly meetings were held with project managers to receive feedback and suggestions for improving the system and documentation.
+- The team continued refining the project structure and functionalities based on recommendations.
+- Documentation and wiki organization were prioritized to ensure clear project tracking.
