@@ -31,7 +31,8 @@
 
 ## 1.2. Component Diagram
 
-<img width="1600" height="1066" alt="image" src="https://github.com/user-attachments/assets/fcbeb03d-737d-4b0d-b55e-8e56ce2fe2f3" />
+<img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/83747748-caa8-4e9e-bbf8-ce07611acd18" />
+
 
 
 ## 1.3. Data Model
