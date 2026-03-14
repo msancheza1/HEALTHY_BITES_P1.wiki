@@ -45,7 +45,7 @@ Additional infrastructure components support the system, including Redis for cac
 
 This deployment architecture ensures scalability, reliability, and efficient performance for the Healthy Bites platform.
 
-<img width="1600" height="1095" alt="image" src="https://github.com/user-attachments/assets/58f878f5-b5a9-4e10-b8ad-815e2d0f0a40" />
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/58f878f5-b5a9-4e10-b8ad-815e2d0f0a40" />
 
 
 ## 1.2. Component Diagram
@@ -70,7 +70,7 @@ Manages personalized features including recipe recommendations, meal planning, a
 
 These components interact with each other to provide a complete user experience. For example, the recommendation and planning functionalities rely on user profile data and available recipes stored in the system.
 
-<img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/83747748-caa8-4e9e-bbf8-ce07611acd18" />
+<img width="1400" height="550" alt="image" src="https://github.com/user-attachments/assets/83747748-caa8-4e9e-bbf8-ce07611acd18" />
 
 
 
@@ -322,7 +322,7 @@ How
 Users can add recipes to favorites from the recipe detail page and access them later from the favorites section.
 
 
-<img width="1412" height="736" alt="image" src="https://github.com/user-attachments/assets/26ac4486-a067-47c2-9bfb-4e5485863cbf" />
+<img width="1300" height="600" alt="image" src="https://github.com/user-attachments/assets/26ac4486-a067-47c2-9bfb-4e5485863cbf" />
 
 
 
