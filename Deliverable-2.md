@@ -46,11 +46,12 @@
 
 ---
 
-## 2. Mockups
+# 2. Mockups
 
-# FR11 — Physical Status Classification 
+## FR11 — Physical Status Classification 
 
 Description
+
 This interface allows the system to classify users according to their physical condition and health goals, enabling personalized recommendations.
 
 What
@@ -75,12 +76,67 @@ Users select their physical condition and health goals through dropdowns or sele
 <img width="703" height="237" alt="image" src="https://github.com/user-attachments/assets/6379a744-37df-45a8-9686-428a2c2b371c" />
 
 
-FR15 — Recipe details 
+## FR15 — Recipe details 
+
+Description
+
+Displays the complete information of a selected recipe.
+
+
+What
+
+Recipe title and image
+
+Ingredients list
+
+Nutritional information
+
+Preparation instructions
+
+Cooking time
+
+User ratings
+
+
+Where
+
+The information is organized in sections within the page, typically with the image and title at the top, followed by ingredients and instructions.
+
+
+How
+
+Users can review the ingredients, see preparation steps, and navigate to the step-by-step cooking guide.
 
 <img width="764" height="607" alt="image" src="https://github.com/user-attachments/assets/6938a037-270f-4fd9-b006-e3d01e610280" />
 
 
 FR16 — Step-by-step recipe view 
+
+Description
+
+Provides a guided cooking experience by showing the preparation steps sequentially.
+
+
+What
+
+Step number
+
+Step description
+
+Visual reference (image or illustration)
+
+Navigation controls (next/previous step)
+
+
+Where
+
+Each step is presented on the screen sequentially with navigation buttons for moving between steps.
+
+
+How
+
+Users follow the instructions step by step while preparing the recipe and move through the process using navigation controls.
+
 
 <img width="544" height="800" alt="image" src="https://github.com/user-attachments/assets/a2c511e6-e666-4a08-b63c-dedb74b8f169" />
 
@@ -89,18 +145,115 @@ https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&
 
 FR17 — Recipe search 
 
+Description
+
+Allows users to search recipes based on ingredients, categories, or health goals.
+
+
+What
+
+Search bar
+
+Filter options
+
+Suggested results
+
+Recipe list
+
+
+Where
+
+The search bar appears at the top of the interface, while the results are displayed below in a list or grid format.
+
+
+How
+
+Users type keywords or select filters, and the system dynamically updates the results according to the query.
+
 <img width="715" height="64" alt="image" src="https://github.com/user-attachments/assets/5b0b244a-533c-422c-ac3c-cf0b31d76b96" />
 
 
 FR14 — Recipe Catalog
 
+Description
+
+This is the main screen where users can explore all available recipes.
+
+What
+
+Recipe cards
+
+Categories
+
+Nutritional indicators
+
+Recipe images and titles
+
+
+Where
+
+Recipes are displayed in a grid layout with categories or filters available at the top or side of the interface.
+
+
+How
+
+Users can scroll through the catalog and select any recipe card to access the detailed recipe page.
+
 
 FR19 — Recipe selection
+
+Description
+
+Allows users to select a specific recipe from the catalog or search results.
+
+
+What
+
+Recipe card
+
+Quick preview information
+
+Selection button
+
+
+Where
+
+Recipe cards appear in the catalog or search results interface.
+
+
+How
+
+Users click on a recipe card to open the recipe detail view.
+
 
 <img width="705" height="623" alt="image" src="https://github.com/user-attachments/assets/9050381f-9dee-4690-b3e7-d0f0a22598e9" />
 
 
 FR21 — Favorite recipes
+
+Description
+
+Allows users to save and manage their favorite recipes.
+
+
+What
+
+Favorite recipes list
+
+Recipe preview cards
+
+Remove from favorites option
+
+
+Where
+
+This screen is accessible from the user profile or navigation menu.
+
+
+How
+
+Users can add recipes to favorites from the recipe detail page and access them later from the favorites section.
+
 
 <img width="1412" height="736" alt="image" src="https://github.com/user-attachments/assets/26ac4486-a067-47c2-9bfb-4e5485863cbf" />
 
@@ -113,12 +266,55 @@ https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?t=iE
 
 FR13 — Preference-aware recommendations
 
+Description
+
+The system suggests recipes based on user preferences and health goals.
+
+
+What
+
+Recommended recipe cards
+
+Personalized suggestions
+
+Health-based filtering
+
+
+Where
+
+Recommendations appear on the home screen or in a dedicated recommendations section.
+
+
+How
+
+The system analyzes user preferences, physical status, and past interactions to generate personalized suggestions.
+
 
 <img width="246" height="335" alt="image" src="https://github.com/user-attachments/assets/3f72c9d2-0e60-46b4-9054-b1ca86cf3ff4" />
 
 
 
 FR25 - PLATFORM LOGO 
+
+Description
+
+Represents the visual identity of the Healthy Bites platform.
+
+
+What
+
+Platform logo
+
+Brand colors and typography
+
+
+Where
+
+The logo appears in the main navigation bar, landing page, and application header.
+
+How
+The logo visually communicates the platform’s focus on healthy cooking, freshness, and accessibility.
+
 
 <img width="650" height="463" alt="image" src="https://github.com/user-attachments/assets/4a9a619b-d5d5-4a47-95f7-467f95ebf50e" />
 
