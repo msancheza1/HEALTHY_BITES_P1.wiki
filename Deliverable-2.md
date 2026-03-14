@@ -391,5 +391,6 @@ The logo visually communicates the platform’s focus on healthy cooking, freshn
 
 # Link video
 
+[Deliverable 2 Video](https://www.canva.com/design/DAHD4cP6cEc/lxCdiPdUEZotb3q-FTUy6A/watch?utm_content=DAHD4cP6cEc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4447b211d3)
 
 ---
