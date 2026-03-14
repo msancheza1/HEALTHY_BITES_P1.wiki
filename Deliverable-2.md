@@ -25,6 +25,8 @@
 
 # 1. Architecture & Data
 
+The Healthy Bites platform follows a layered architecture that separates the system into presentation, application, and data layers. This design improves modularity, scalability, and maintainability of the system.
+
 ## 1.1. Deployment Diagram
 
 <img width="1600" height="578" alt="image" src="https://github.com/user-attachments/assets/71bed285-2592-462d-bf05-319dfdaec71c" />
