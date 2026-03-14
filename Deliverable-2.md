@@ -110,7 +110,7 @@ Users can review the ingredients, see preparation steps, and navigate to the ste
 <img width="764" height="607" alt="image" src="https://github.com/user-attachments/assets/6938a037-270f-4fd9-b006-e3d01e610280" />
 
 
-FR16 — Step-by-step recipe view 
+## FR16 — Step-by-step recipe view 
 
 Description
 
@@ -143,7 +143,7 @@ Users follow the instructions step by step while preparing the recipe and move t
 https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?p=f&t=TjpUUXUKUbdjNcV6-0&fullscreen=1 
 
 
-FR17 — Recipe search 
+## FR17 — Recipe search 
 
 Description
 
@@ -173,7 +173,7 @@ Users type keywords or select filters, and the system dynamically updates the re
 <img width="715" height="64" alt="image" src="https://github.com/user-attachments/assets/5b0b244a-533c-422c-ac3c-cf0b31d76b96" />
 
 
-FR14 — Recipe Catalog
+## FR14 — Recipe Catalog
 
 Description
 
@@ -200,7 +200,7 @@ How
 Users can scroll through the catalog and select any recipe card to access the detailed recipe page.
 
 
-FR19 — Recipe selection
+## FR19 — Recipe selection
 
 Description
 
@@ -229,7 +229,7 @@ Users click on a recipe card to open the recipe detail view.
 <img width="705" height="623" alt="image" src="https://github.com/user-attachments/assets/9050381f-9dee-4690-b3e7-d0f0a22598e9" />
 
 
-FR21 — Favorite recipes
+## FR21 — Favorite recipes
 
 Description
 
@@ -264,7 +264,7 @@ https://www.figma.com/make/Thr6Q3kd0qi1LCsNYt83jU/Design-recipe-step-screen?t=iE
 
 
 
-FR13 — Preference-aware recommendations
+## FR13 — Preference-aware recommendations
 
 Description
 
