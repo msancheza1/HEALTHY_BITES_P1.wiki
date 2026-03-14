@@ -46,9 +46,31 @@
 
 ---
 
-# 2. Mockups
+## 2. Mockups
 
-FR11 — Physical Status Classification 
+# FR11 — Physical Status Classification 
+
+Description
+This interface allows the system to classify users according to their physical condition and health goals, enabling personalized recommendations.
+
+What
+
+Physical status categories
+
+Health goals selection
+
+Medical condition indicators
+
+Confirmation button
+
+Where
+
+The form is displayed as an onboarding or profile configuration screen where users provide information about their health status.
+
+How
+
+Users select their physical condition and health goals through dropdowns or selection cards. Once submitted, the system uses this information to adapt the recommendations.
+
 
 <img width="703" height="237" alt="image" src="https://github.com/user-attachments/assets/6379a744-37df-45a8-9686-428a2c2b371c" />
 
