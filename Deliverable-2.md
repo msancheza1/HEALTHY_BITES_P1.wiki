@@ -31,15 +31,63 @@
 
 ## 1.2. Component Diagram
 
+Description
+
+The component diagram shows the main software modules that compose the Healthy Bites system and the relationships between them.
+
+The system is divided into three main components:
+
+Accounts Component
+
+Responsible for user management, including user registration, authentication, profile management, and BMI calculation.
+
+Recipe Component
+
+Handles all recipe-related functionality such as displaying recipes, searching recipes, viewing step-by-step instructions, and managing favorite recipes.
+
+Planner Component
+
+Manages personalized features including recipe recommendations, meal planning, and tracking user progress related to health and nutrition goals.
+
+These components interact with each other to provide a complete user experience. For example, the recommendation and planning functionalities rely on user profile data and available recipes stored in the system.
+
 <img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/83747748-caa8-4e9e-bbf8-ce07611acd18" />
 
 
 
 ## 1.3. Data Model
 
+Description
+
+The relational data model represents the structure of the database used in the Healthy Bites system.
+
+The users table stores authentication and account information for each user. Each user is associated with a profile, which contains additional health-related data such as weight, height, dietary preferences, and health conditions.
+
+Recipes are stored in the recipes table and are linked to the user who created them. Each recipe is connected to multiple ingredients through the recipe_ingredients relationship, which defines the quantity and unit of each ingredient used.
+
+The ingredients table stores nutritional information such as calories, protein, carbohydrates, and fat.
+
+Users can create meal plans, which associate specific recipes with dates and meal types. The system also supports shopping lists, where users can store ingredients needed for recipes.
+
+This relational structure enables efficient management of users, recipes, nutritional information, and personalized planning features within the platform.
+
 <img width="1132" height="1388" alt="diagram-export-10-3-2026-12_43_14" src="https://github.com/user-attachments/assets/2511d1b2-0281-4529-9b52-288345c9fb37" />
 
 ## 1.4.  implementation diagram
+
+Description
+
+The implementation diagram illustrates how the Healthy Bites system components are implemented and integrated at the infrastructure level.
+
+Users interact with the application through web or mobile browsers, which connect to the frontend hosted as a React application. Static assets are delivered through a CDN to improve performance.
+
+Requests are routed through a load balancer that distributes traffic across multiple Django API servers to ensure scalability and reliability.
+
+The backend services interact with the data layer, which includes a PostgreSQL primary database, a replica for redundancy, and a Redis cache for faster data access.
+
+The system also integrates external services such as AI-based recommendation services and nutrition APIs. Additional infrastructure components include storage for images and files, notification services for email and push notifications, and monitoring tools for logs and system metrics.
+
+
 <img width="1424" height="811" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/9b5c1a81-b9c9-4b59-9ab7-f72c42889b5c" />
 
 
