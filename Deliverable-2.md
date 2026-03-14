@@ -45,7 +45,8 @@ Additional infrastructure components support the system, including Redis for cac
 
 This deployment architecture ensures scalability, reliability, and efficient performance for the Healthy Bites platform.
 
-<img width="1600" height="1223" alt="image" src="https://github.com/user-attachments/assets/6095a28a-bda8-4452-a9a4-263a4b991a94" />
+<img width="1600" height="1095" alt="image" src="https://github.com/user-attachments/assets/58f878f5-b5a9-4e10-b8ad-815e2d0f0a40" />
+
 
 ## 1.2. Component Diagram
 
