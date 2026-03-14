@@ -27,9 +27,25 @@
 
 The Healthy Bites platform follows a layered architecture that separates the system into presentation, application, and data layers. This design improves modularity, scalability, and maintainability of the system.
 
+
 ## 1.1. Deployment Diagram
 
-<img width="1600" height="578" alt="image" src="https://github.com/user-attachments/assets/71bed285-2592-462d-bf05-319dfdaec71c" />
+
+Description
+
+The deployment diagram illustrates the physical distribution of the Healthy Bites system across different infrastructure nodes and how these nodes communicate with each other.
+
+Users access the platform through web or mobile browsers using HTTPS connections. These requests are routed through a Content Delivery Network (CDN), which improves performance by delivering static assets efficiently.
+
+Traffic is then directed to a load balancer that distributes incoming requests across multiple backend application servers. These servers run the Django backend, which processes application logic such as user authentication, recipe management, and personalized recommendations.
+
+The backend servers communicate with the data layer, where a PostgreSQL database stores all system data, including users, recipes, ingredients, and meal plans. A replica database is used to improve availability and scalability.
+
+Additional infrastructure components support the system, including Redis for caching frequently accessed data, cloud storage for images and files, and monitoring services that track system performance and logs.
+
+This deployment architecture ensures scalability, reliability, and efficient performance for the Healthy Bites platform.
+
+<img width="1600" height="1223" alt="image" src="https://github.com/user-attachments/assets/6095a28a-bda8-4452-a9a4-263a4b991a94" />
 
 ## 1.2. Component Diagram
 
