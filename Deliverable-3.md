@@ -95,6 +95,11 @@ This relational structure enables efficient management of users, recipes, nutrit
 ---
 # 2. Corporate Image 
 
+## Logo 
+
+## Slogan 
+
+## Color Palette
 
 ---
 
