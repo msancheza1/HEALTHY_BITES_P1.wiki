@@ -1,7 +1,6 @@
 # Deliverable 3
 
-## Solution design + Functionality preview
-
+## MVP
 # 🥗 HEALTHY BITES  
 
 ---
