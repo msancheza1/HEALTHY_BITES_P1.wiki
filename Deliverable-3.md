@@ -97,7 +97,15 @@ This relational structure enables efficient management of users, recipes, nutrit
 
 ## Logo 
 
+<img width="650" height="463" alt="image" src="https://github.com/user-attachments/assets/fe3f52be-73a9-4e04-93a7-df8329a02b04" />
+
+<img width="706" height="804" alt="image" src="https://github.com/user-attachments/assets/2544e657-c951-4c10-8820-1c963223f3cb" />
+
+
 ## Slogan 
+
+"Health in every recipe, balance in every dish"
+
 
 ## Color Palette
 
