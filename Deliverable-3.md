@@ -109,7 +109,63 @@ This relational structure enables efficient management of users, recipes, nutrit
 
 ## Color Palette
 
+Our color palette reflects freshness, balance, and vitality—core values of the Healthy Bites brand. The combination of greens, neutrals, and accent colors creates a clean and inviting visual identity.
+
+
+🌿 Primary Colors
+
+Primary Green #2E7D5B
+
+Used for main branding elements, buttons, and key highlights. Represents freshness, health, and trust.
+
+Light Green #6FCF97
+
+Supports the primary green in gradients, backgrounds, and secondary elements. Adds a fresh and vibrant touch.
+
+Soft Green #E8F5E9
+
+Ideal for subtle backgrounds and sections. Provides a calm and natural feel.
+
+
+⚪ Neutral Colors
+
+White Background #FFFFFF
+
+Main background color to ensure clarity and readability.
+
+Card Background #F4FBF7
+
+Used for cards, containers, and sections to create soft contrast without losing the clean aesthetic.
+
+
+🌟 Accent Colors
+
+Favorite Yellow #F2C94C
+
+Used for highlights, calls-to-action, and important elements. Adds warmth and draws attention.
+
+Error / Danger Red #EB5757
+
+Used for alerts, errors, or warnings. Ensures clear communication of critical information.
+
+
+🔤 Text Color
+
+Dark Text #1F2933
+
+Primary text color for readability and contrast against light backgrounds.
+
+
 <img width="917" height="287" alt="image" src="https://github.com/user-attachments/assets/f09d2043-d7f9-4ba0-8f36-bd404c772253" />
+
+✨ Usage Guidelines
+
+Prioritize green tones to maintain a healthy and natural brand identity.
+Use yellow sparingly to highlight important actions or information.
+Keep backgrounds light and clean to enhance readability.
+Ensure sufficient contrast between text and background for accessibility.
+
+
 
 
 
