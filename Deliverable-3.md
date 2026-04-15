@@ -114,6 +114,7 @@ Our color palette reflects freshness, balance, and vitality—core values of the
 
 🌿 Primary Colors
 
+
 Primary Green #2E7D5B
 
 Used for main branding elements, buttons, and key highlights. Represents freshness, health, and trust.
@@ -129,6 +130,7 @@ Ideal for subtle backgrounds and sections. Provides a calm and natural feel.
 
 ⚪ Neutral Colors
 
+
 White Background #FFFFFF
 
 Main background color to ensure clarity and readability.
@@ -139,6 +141,7 @@ Used for cards, containers, and sections to create soft contrast without losing 
 
 
 🌟 Accent Colors
+
 
 Favorite Yellow #F2C94C
 
@@ -151,6 +154,7 @@ Used for alerts, errors, or warnings. Ensures clear communication of critical in
 
 🔤 Text Color
 
+
 Dark Text #1F2933
 
 Primary text color for readability and contrast against light backgrounds.
@@ -158,11 +162,16 @@ Primary text color for readability and contrast against light backgrounds.
 
 <img width="917" height="287" alt="image" src="https://github.com/user-attachments/assets/f09d2043-d7f9-4ba0-8f36-bd404c772253" />
 
+
 ✨ Usage Guidelines
 
+
 Prioritize green tones to maintain a healthy and natural brand identity.
+
 Use yellow sparingly to highlight important actions or information.
+
 Keep backgrounds light and clean to enhance readability.
+
 Ensure sufficient contrast between text and background for accessibility.
 
 
