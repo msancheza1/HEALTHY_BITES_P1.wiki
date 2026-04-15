@@ -101,6 +101,10 @@ This relational structure enables efficient management of users, recipes, nutrit
 
 ## Color Palette
 
+<img width="917" height="287" alt="image" src="https://github.com/user-attachments/assets/f09d2043-d7f9-4ba0-8f36-bd404c772253" />
+
+
+
 ---
 
 
