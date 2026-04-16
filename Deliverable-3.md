@@ -69,7 +69,7 @@ Manages personalized features including recipe recommendations, meal planning, a
 
 These components interact with each other to provide a complete user experience. For example, the recommendation and planning functionalities rely on user profile data and available recipes stored in the system.
 
-<img width="1400" height="550" alt="image" src="https://github.com/user-attachments/assets/83747748-caa8-4e9e-bbf8-ce07611acd18" />
+<img width="1901" height="800" alt="Componentes Healthy bites (1)" src="https://github.com/user-attachments/assets/b918b558-825e-410f-b4d8-285b7d31f752" />
 
 
 
@@ -89,7 +89,7 @@ Users can create meal plans, which associate specific recipes with dates and mea
 
 This relational structure enables efficient management of users, recipes, nutritional information, and personalized planning features within the platform.
 
-<img width="1132" height="1388" alt="diagram-export-10-3-2026-12_43_14" src="https://github.com/user-attachments/assets/2511d1b2-0281-4529-9b52-288345c9fb37" />
+<img width="1132" height="800" alt="diagram-export-10-3-2026-12_43_14" src="https://github.com/user-attachments/assets/2511d1b2-0281-4529-9b52-288345c9fb37" />
 
 
 ---
