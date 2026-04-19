@@ -182,7 +182,7 @@ Ensure sufficient contrast between text and background for accessibility.
 
 
 # 3. Link Video
-
+[Deliverable 3 Video](https://youtu.be/gK0CIF2CUug)
 ---
 
 
