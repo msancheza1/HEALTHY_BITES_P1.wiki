@@ -1,52 +1,52 @@
-# Weekly Meeting 14
+# Weekly Meeting 15
 ## Topic
-**Integration, Testing & Usability Review**
+**Final Adjustments & Sprint 4 Closure**
 ## Summary
-The team focused on integrating all Sprint 4 features, running internal tests, and reviewing usability feedback from external users. The chatbot and Mark as Completed flow were tested end-to-end.
+The team applied final improvements based on usability feedback, prepared the Sprint 4 deliverable documentation, and completed the wiki with all retrospectives and weekly summaries.
  
 ---
 ## Team Progress
 ### Jose Luis Restrepo
 | Section | Description |
 |---|---|
-| **Last week** | Implemented chatbot ingredient parsing and recipe suggestion logic. |
-| **This week** | Integrated the chatbot frontend with the backend and tested the recommendation flow. |
-| **Obstacles** | Edge cases with rare ingredient combinations required additional filtering adjustments. |
+| **Last week** | Integrated chatbot frontend with backend and resolved edge cases. |
+| **This week** | Improved chatbot response formatting and supported final system adjustments for the deliverable. |
+| **Obstacles** | None significant. |
  
 ---
 ### Yilmar Murillo
 | Section | Description |
 |---|---|
-| **Last week** | Completed the backend for Mark as Completed. |
-| **This week** | Connected the frontend UI for completed recipes and fixed mobile display issues on recipe cards. |
-| **Obstacles** | Responsive layout on smaller screens needed extra Bootstrap adjustments. |
+| **Last week** | Fixed mobile display issues on recipe cards and completed recipe UI. |
+| **This week** | Added final visual improvements to the planner and progress views, ensuring interface consistency across all screens. |
+| **Obstacles** | Maintaining visual consistency across the accounts, recipes, and planner apps required careful review. |
  
 ---
 ### Mariana Sanchez
 | Section | Description |
 |---|---|
-| **Last week** | Documented requirements and usability observations. |
-| **This week** | Coordinated usability testing with external users and gathered feedback on chatbot and progress features. |
-| **Obstacles** | Scheduling external testers required some coordination. |
+| **Last week** | Gathered external user feedback and documented usability observations. |
+| **This week** | Implemented usability improvements based on external recommendations and finalized the usability analysis section. |
+| **Obstacles** | None significant. |
  
 ---
 ### Jeronimo Rodriguez
 | Section | Description |
 |---|---|
-| **Last week** | Updated implementation view diagrams. |
-| **This week** | Finalized the data model diagram to reflect USER_RECIPE_PROGRESS, BMI_RECORD, and MEAL_PLAN relationships. |
+| **Last week** | Finalized the data model diagram. |
+| **This week** | Ensured all diagrams (deployment, implementation, data model) are consistent with the final system state and updated the wiki accordingly. |
 | **Obstacles** | None significant. |
  
 ---
 ### Fabiola Valencia
 | Section | Description |
 |---|---|
-| **Last week** | Integrated progress records with the history view. |
-| **This week** | Improved progress charts readability using Chart.js labels, titles, and spacing based on usability feedback. |
-| **Obstacles** | Chart.js configuration for multi-dataset charts required additional research. |
+| **Last week** | Improved Chart.js progress charts. |
+| **This week** | Finalized all wiki pages including retrospectives, weeklies, and requirements table. |
+| **Obstacles** | None significant. |
  
 ---
 ## Additional Notes
-- An external user tested the application and provided feedback on the chatbot response clarity and the progress chart readability.
-- All critical bugs found during testing were logged and assigned for correction.
----
+- The team completed Sprint 4 and prepared the final MVP deliverable documentation.
+- All implemented requirements (FR20, FR23, DR04) were verified and documented.
+- FR24 (Ingredient Substitutions) was formally recorded as not implemented in this sprint.
