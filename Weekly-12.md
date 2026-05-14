@@ -1,67 +1,51 @@
 # Weekly Meeting 12
-
 ## Topic
-**Final Adjustments & Continuous Improvement**
-
+**Sprint 4 Kickoff — Chatbot & User Progress**
 ## Summary
-The team focused on applying final improvements based on feedback, refining functionalities, and maintaining continuous progress through weekly meetings and testing.
-
+The team officially started Sprint 4, focusing on the implementation of the ingredient-based chatbot (FR23) and the "Mark as Completed" feature (DR04 / FR20). Tasks were distributed and the technical approach for the chatbot integration was discussed.
+ 
 ---
-
 ## Team Progress
-
 ### Jose Luis Restrepo
-
 | Section | Description |
 |---|---|
-| **Last week** | Continued chatbot development. |
-| **This week** | Improved chatbot functionality and supported final system adjustments. |
-| **Obstacles** | None significant. |
-
+| **Last week** | Finished Sprint 3 tasks related to restriction-based filtering and shopping list. |
+| **This week** | Started development of the ingredient-based chatbot (FR23). |
+| **Obstacles** | Defining the right approach for chatbot integration within Django. |
+ 
 ---
-
 ### Yilmar Murillo
-
 | Section | Description |
 |---|---|
-| **Last week** | Fixed UI issues and alerts. |
-| **This week** | Added images to the “About” section and continued improving interface consistency. |
-| **Obstacles** | Maintaining consistency across all views required adjustments. |
-
+| **Last week** | Worked on UI consistency and responsive design improvements from Sprint 3. |
+| **This week** | Started implementing the "Mark as Completed" feature (FR20) in the planner app. |
+| **Obstacles** | None significant. |
+ 
 ---
-
 ### Mariana Sanchez
-
 | Section | Description |
 |---|---|
-| **Last week** | Worked on user feedback improvements. |
-| **This week** | Supported implementation of improvements based on external user recommendations. |
+| **Last week** | Supported usability testing and wiki documentation for Sprint 3. |
+| **This week** | Began documenting Sprint 4 scope and updating the project wiki. |
 | **Obstacles** | None significant. |
-
+ 
 ---
-
 ### Jeronimo Rodriguez
-
 | Section | Description |
 |---|---|
-| **Last week** | Updated component diagram. |
-| **This week** | Ensured diagram consistency with latest system changes. |
-| **Obstacles** | None significant. |
-
+| **Last week** | Updated the data model and component diagrams for Sprint 3 deliverables. |
+| **This week** | Started updating the deployment and implementation views for Sprint 4. |
+| **Obstacles** | Aligning diagram updates with new planner app features. |
+ 
 ---
-
 ### Fabiola Valencia
-
 | Section | Description |
 |---|---|
-| **Last week** | Worked on wiki and retrospectives. |
-| **This week** | Continued organizing documentation and tracking project progress. |
+| **Last week** | Helped organize shopping list and favorites pages. |
+| **This week** | Began working on the USER_RECIPE_PROGRESS model and database migrations (DR04). |
 | **Obstacles** | None significant. |
-
+ 
 ---
-
 ## Additional Notes
-
-- The team conducted weekly meetings with project management peers and received valuable feedback.
-- An external user tested the application and provided recommendations that were implemented.
-- Continuous improvements were made in both functionality and user experience.
+- The team reviewed the remaining requirements (FR20, FR23, DR04) and confirmed FR24 (Ingredient Substitutions) will not be implemented this sprint.
+- Sprint 4 planning was completed and tasks were assigned to each team member.
