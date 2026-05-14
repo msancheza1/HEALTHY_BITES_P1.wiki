@@ -19,7 +19,6 @@
 **EAFIT University**  
 **2026-1**
 
-
 ---
 
 # 1. Project Requirements
@@ -81,6 +80,7 @@ flowchart LR
 
     Templates --> Bootstrap[Bootstrap 5.3<br/>Responsive UI]
     Templates --> Charts[Chart.js<br/>BMI and Progress Charts]
+```
 
 ### Deployment elements
 
@@ -141,7 +141,7 @@ flowchart TD
 
     UI --> StaticFiles[Static Files<br/>CSS, JS, Images]
     UI --> MediaFiles[Media Files<br/>Recipe Images]
-
+```
 
 ### Component description
 
@@ -154,8 +154,6 @@ flowchart TD
 | Static Files | Stores frontend resources such as CSS, JavaScript, images, and the platform logo. | FR25 |
 | Media Files | Stores recipe images or uploaded files. | FR14, FR15, FR16 |
 | Database | Persists users, profiles, BMI records, recipes, favorites, progress, and planning data. | DR04 and all persistence-related requirements |
-
----
 
 ### Developed requirements represented in the implementation view
 
@@ -303,4 +301,68 @@ erDiagram
         decimal quantity
         string unit
     }
+```
 
+### Data model explanation
+
+| Entity | Purpose |
+|---|---|
+| USER | Represents the authenticated user managed by Django authentication. |
+| USER_PROFILE | Stores the user's health information, including weight, height, BMI, physical status, goals, allergies, dietary restrictions, and health conditions. |
+| BMI_RECORD | Stores historical BMI and weight records to support progress charts and progress history. |
+| RECIPE | Stores the main recipe information, including title, description, image, category, cooking time, and dietary attributes. |
+| RECIPE_STEP | Stores the ordered preparation steps for each recipe. |
+| FAVORITE | Stores the relationship between users and their favorite recipes. |
+| USER_RECIPE_PROGRESS | Stores user progress related to selected or completed recipes. |
+| MEAL_PLAN | Represents a user's meal plan for a specific period. |
+| MEAL_PLAN_ITEM | Connects recipes to a meal plan and organizes them by date or meal type. |
+| SHOPPING_LIST_ITEM | Stores the ingredients generated from selected recipes or planned meals. |
+
+### Persistence requirements covered by the data model
+
+| Requirement | How the data model supports it |
+|---|---|
+| DR01 — User Persistence | The USER entity provides a unique identifier for each user. |
+| DR02 — Profile Persistence | USER_PROFILE is linked to one user and stores the user's health data. |
+| DR03 — Recipes with Ingredients & Steps | RECIPE and RECIPE_STEP allow complete retrieval of recipe information and instructions. |
+| DR04 — User Progress | USER_RECIPE_PROGRESS, BMI_RECORD, FAVORITE, and MEAL_PLAN store the relationship between users, recipes, and progress history. |
+| DR05 — Referential Integrity | Foreign keys connect users, profiles, recipes, favorites, steps, progress records, and meal plans. |
+
+---
+
+# 3. Usability Analysis
+
+A usability analysis was conducted with three potential users interacting with the main features of the Healthy Bites MVP. The evaluated flows included registration, login, profile management, recipe catalog, recipe search, recipe details, step-by-step instructions, favorites, recommendations, shopping list, and progress history.
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|---|---|---|
+| User 1 was able to register and log in, but expected a clearer transition from registration to profile completion. | Add a message or redirect after registration guiding the user to complete their nutrition profile. | Yes |
+| User 1 understood the profile screen, but suggested that BMI and physical status should be visually highlighted. | Display BMI and physical status using cards, labels, or visual indicators. | Yes |
+| User 1 found the recipe catalog easy to access, but wanted clearer categories or filters at the top of the page. | Improve the catalog layout by placing search and filtering options in a visible section. | Yes |
+| User 2 used the recipe search successfully, but expected the results to consider dietary restrictions such as vegetarian, gluten-free, lactose-free, or diabetic-friendly recipes. | Connect the search and filtering logic with the dietary attributes stored in the recipe model and user profile. | Yes |
+| User 2 liked the recipe detail page, but suggested that ingredients, preparation time, and nutrition-related information should be easier to identify. | Reorganize the recipe detail page into clear sections: image, title, cooking time, ingredients, nutrition, and steps. | Yes |
+| User 2 completed the step-by-step recipe flow, but the navigation buttons needed to be more visible. | Increase the size, position, and contrast of the next and previous buttons in the step-by-step view. | Yes |
+| User 3 saved recipes as favorites without difficulty, but requested a clear option to remove recipes from the favorites page. | Add a visible remove-from-favorites button in the favorites list. | Yes |
+| User 3 found the BMI progress history useful, but suggested that charts should be easier to interpret. | Improve chart labels, titles, and visual spacing in the progress history page. | Yes |
+| User 3 considered the shopping list useful, but repeated ingredients should be grouped instead of appearing multiple times. | Consolidate repeated ingredients and sum their quantities in the generated shopping list. | Yes |
+| On mobile screen sizes, some recipe cards and buttons occupied too much space. | Improve responsive design using Bootstrap utilities and more compact card spacing. | Yes |
+
+---
+
+## Usability analysis conclusion
+
+The usability analysis showed that Healthy Bites is understandable for new users and supports the main MVP flows: authentication, profile management, BMI tracking, recipe exploration, recipe details, step-by-step cooking instructions, favorites, recommendations, shopping list, and progress history.
+
+The main improvements focused on:
+
+- Clearer onboarding after registration.
+- Better visual presentation of BMI and physical status.
+- More visible recipe search and filtering options.
+- Clearer recipe detail organization.
+- Improved step-by-step navigation.
+- Easier management of favorite recipes.
+- Better progress chart readability.
+- Ingredient grouping in shopping lists.
+- Better responsive behavior for mobile screens.
+
+These improvements strengthen the usability of the developed requirements and directly support the main goal of the application: helping users plan healthier meals according to their physical condition, preferences, and dietary restrictions.
