@@ -65,22 +65,7 @@ Healthy Bites is deployed as a web application built with Django. The user acces
 
 For development, the project uses SQLite as the database. The application also includes Bootstrap for the responsive frontend and Chart.js for BMI and progress visualization.
 
-```mermaid
-flowchart LR
-    User[End User<br/>Web Browser] -->|HTTP / HTTPS| Django[Django Web Application<br/>Django 5.2]
 
-    Django --> Templates[HTML Templates<br/>Django Templates]
-    Django --> Static[Static Files<br/>CSS, JS, Images]
-    Django --> Media[Media Files<br/>Recipe Images / Uploads]
-    Django --> DB[(SQLite Database<br/>Development Database)]
-
-    Django --> Accounts[accounts App<br/>Authentication and Profiles]
-    Django --> Recipes[recipes App<br/>Recipe Management]
-    Django --> Planner[planner App<br/>Meal Planning and Progress]
-
-    Templates --> Bootstrap[Bootstrap 5.3<br/>Responsive UI]
-    Templates --> Charts[Chart.js<br/>BMI and Progress Charts]
-```
 
 ### Deployment elements
 
@@ -104,44 +89,8 @@ flowchart LR
 
 The system follows the MVC/MVT structure used by Django. The project is organized into Django apps that separate responsibilities: user accounts, recipes, and planning/progress.
 
-```mermaid
-flowchart TD
-    UI[User Interface<br/>Django Templates + Bootstrap]
+<img width="1600" height="673" alt="image" src="https://github.com/user-attachments/assets/5a04adff-031f-4485-b6f1-c58390a881fd" />
 
-    UI --> AccountsViews[accounts Views]
-    UI --> RecipesViews[recipes Views]
-    UI --> PlannerViews[planner Views]
-
-    AccountsViews --> AccountsForms[accounts Forms]
-    AccountsViews --> AccountsModels[accounts Models]
-
-    RecipesViews --> RecipesModels[recipes Models]
-    RecipesViews --> RecipeTemplates[Recipe Templates]
-
-    PlannerViews --> PlannerModels[planner Models]
-    PlannerViews --> PlannerTemplates[Planner Templates]
-
-    AccountsModels --> UserProfile[UserProfile]
-    AccountsModels --> BMIRecord[BMIRecord]
-
-    RecipesModels --> Recipe[Recipe]
-    RecipesModels --> RecipeStep[RecipeStep]
-    RecipesModels --> Favorite[Favorite]
-
-    PlannerModels --> Progress[Progress / History Records]
-    PlannerModels --> MealPlanning[Meal Planning Data]
-
-    UserProfile --> Database[(Database)]
-    BMIRecord --> Database
-    Recipe --> Database
-    RecipeStep --> Database
-    Favorite --> Database
-    Progress --> Database
-    MealPlanning --> Database
-
-    UI --> StaticFiles[Static Files<br/>CSS, JS, Images]
-    UI --> MediaFiles[Media Files<br/>Recipe Images]
-```
 
 ### Component description
 
@@ -189,119 +138,8 @@ flowchart TD
 
 The following data model represents the main persistent information required by Healthy Bites. It is based on the repository structure and the project features: user authentication, user profiles, BMI records, recipes, recipe steps, favorites, progress history, and meal planning.
 
-```mermaid
-erDiagram
-    USER ||--o| USER_PROFILE : has
-    USER ||--o{ BMI_RECORD : records
-    USER ||--o{ FAVORITE : saves
-    USER ||--o{ USER_RECIPE_PROGRESS : tracks
-    USER ||--o{ MEAL_PLAN : creates
+<img width="1132" height="1388" alt="image" src="https://github.com/user-attachments/assets/757e9a3c-2edf-4261-9be7-8cf2c6c7fa21" />
 
-    RECIPE ||--o{ RECIPE_STEP : contains
-    RECIPE ||--o{ FAVORITE : appears_in
-    RECIPE ||--o{ USER_RECIPE_PROGRESS : appears_in
-    RECIPE ||--o{ MEAL_PLAN_ITEM : planned_in
-
-    MEAL_PLAN ||--o{ MEAL_PLAN_ITEM : includes
-    MEAL_PLAN ||--o{ SHOPPING_LIST_ITEM : generates
-
-    USER {
-        int id PK
-        string username
-        string email
-        string password
-        datetime date_joined
-        boolean is_active
-    }
-
-    USER_PROFILE {
-        int id PK
-        int user_id FK
-        decimal weight
-        decimal height
-        decimal bmi
-        string physical_status
-        string health_goal
-        text allergies
-        text dietary_restrictions
-        text health_conditions
-        datetime created_at
-        datetime updated_at
-    }
-
-    BMI_RECORD {
-        int id PK
-        int user_id FK
-        decimal weight
-        decimal height
-        decimal bmi
-        datetime recorded_at
-    }
-
-    RECIPE {
-        int id PK
-        string title
-        text description
-        string image
-        int cooking_time
-        string category
-        boolean is_vegetarian
-        boolean is_diabetic_friendly
-        boolean is_lactose_free
-        boolean is_gluten_free
-        datetime created_at
-        datetime updated_at
-    }
-
-    RECIPE_STEP {
-        int id PK
-        int recipe_id FK
-        int step_number
-        text instruction
-        string image
-    }
-
-    FAVORITE {
-        int id PK
-        int user_id FK
-        int recipe_id FK
-        datetime created_at
-    }
-
-    USER_RECIPE_PROGRESS {
-        int id PK
-        int user_id FK
-        int recipe_id FK
-        string status
-        datetime selected_at
-        datetime completed_at
-    }
-
-    MEAL_PLAN {
-        int id PK
-        int user_id FK
-        string name
-        date start_date
-        date end_date
-        datetime created_at
-    }
-
-    MEAL_PLAN_ITEM {
-        int id PK
-        int meal_plan_id FK
-        int recipe_id FK
-        date planned_date
-        string meal_type
-    }
-
-    SHOPPING_LIST_ITEM {
-        int id PK
-        int meal_plan_id FK
-        string ingredient_name
-        decimal quantity
-        string unit
-    }
-```
 
 ### Data model explanation
 
@@ -366,3 +204,7 @@ The main improvements focused on:
 - Better responsive behavior for mobile screens.
 
 These improvements strengthen the usability of the developed requirements and directly support the main goal of the application: helping users plan healthier meals according to their physical condition, preferences, and dietary restrictions.
+
+---
+# 4. Video
+
