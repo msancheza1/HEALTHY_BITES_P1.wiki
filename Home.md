@@ -39,10 +39,6 @@
 
 1. [Team members](Team-members)
 2. [Product vision board](Product-vision-board)
-3. [Information Gathering](Information-Gathering)
-4. [Project References](Project-References)
-5. [Functional Requirements](Functional-Requirements)
-6. [Domain Model](Domain-Model)
-7. [Elevator Pitch](Elevator-Pitch)
-8. [High Level Diagram](High-Level-Diagram)
-9. [UI Kit Activity](UI-Kit-Activity)
+3. [Project References](Project-References)
+4. [Elevator Pitch](Elevator-Pitch)
+
