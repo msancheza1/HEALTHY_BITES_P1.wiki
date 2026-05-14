@@ -50,7 +50,7 @@ The table includes the functional requirements defined for the project, the requ
 | FR20 | **Mark as Completed.** The system shall allow users to mark a selected recipe as completed. | SHOULD | Yes | Sprint 4 |
 | FR21 | **Favorite Recipes.** The system shall allow users to save, view, manage, and remove favorite recipes. | SHOULD | Yes | Sprint 2 and Sprint 3 |
 | FR22 | **Automatic Shopping List.** The system shall generate a shopping list based on selected recipes or planned meals. | SHOULD | Yes | Sprint 3 |
-| FR23 | **Ingredient-Based Chatbot Recommendations.** The system shall allow a chatbot to recommend recipes based on available ingredients. | COULD | No | N/A |
+| FR23 | **Ingredient-Based Chatbot Recommendations.** The system shall allow a chatbot to recommend recipes based on available ingredients. | COULD | Yes | sprint 4 |
 | FR24 | **Ingredient Substitutions.** The system shall allow the chatbot to suggest substitutions when an ingredient is missing. | COULD | No | N/A |
 | FR25 | **Platform Logo.** The system shall display the platform logo consistently across the main user interface. | SHOULD | Yes | Sprint 3 |
 | DR04 | **User Progress.** The system shall store the relationship between users and recipes to support selected recipes, completed recipes, BMI records, and progress tracking. | SHOULD | Yes | Sprint 4 |
