@@ -1,9 +1,5 @@
 # Deliverable 4 — MVP + Documentation
 
-> **Project:** Healthy Bites  
-> **Repository:** HEALTHY_BITES_P1  
-> **Document scope:** Items 1, 2 and 3 of Deliverable 4  
-> **Format:** GitHub Wiki / Markdown  
 
 ---
 
