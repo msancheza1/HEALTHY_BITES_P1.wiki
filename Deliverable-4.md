@@ -65,6 +65,7 @@ Healthy Bites is deployed as a web application built with Django. The user acces
 
 For development, the project uses SQLite as the database. The application also includes Bootstrap for the responsive frontend and Chart.js for BMI and progress visualization.
 
+<img width="1600" height="753" alt="image" src="https://github.com/user-attachments/assets/776c17c5-9cc9-4054-982b-243a08d9ca2f" />
 
 
 ### Deployment elements
